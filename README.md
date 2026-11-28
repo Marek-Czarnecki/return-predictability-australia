@@ -1,4 +1,6 @@
-# Historical universe contamination in an adaptive trend-following backtest
+# Historical universe contamination in an adaptive trend-following backtest: Evidence from Australian equities
+
+Public reproducibility companion for the study of historical universe contamination in an adaptive ASX 200 trend-following backtest using a common point-in-time data panel spanning 2000–2026.
 
 ## Reproduce manuscript v13 from aggregate evidence
 
@@ -17,50 +19,35 @@ python -m unittest discover -s tests -p 'test_reproduce_v13.py' -v
 jupyter notebook reproduce_results.ipynb
 ```
 
-On Windows activate with `.venv\Scripts\activate`. In Jupyter select Run all. The [notebook](reproduce_results.ipynb) uses the same analysis as the terminal script. Generated files go to `outputs/v13`; the frozen inputs are unchanged. This reproduces exhibits from retained aggregate results, not an independent rerun from licensed observations. See [v13 reproduction](REPRODUCIBILITY_V13.md) and [data availability](DATA_AVAILABILITY.md). 
+On Windows activate with `.venv\Scripts\activate`. In Jupyter select Run all. The [notebook](reproduce_results.ipynb) uses the same analysis as the terminal script. Generated files go to `outputs/v13`; the frozen inputs are unchanged. This reproduces exhibits from retained aggregate results, not an independent rerun from licensed observations. See [v13 reproduction](REPRODUCIBILITY_V13.md) and [data availability](DATA_AVAILABILITY.md).
 
-## Historical public companion
+## Principal findings
 
-This repository is the public reproducibility companion for the empirical study **Historical universe contamination in an adaptive trend-following backtest: Evidence from Australian equities**.
+The controlled four-cell experiment crosses point-in-time and retrospective ASX 200 membership with parameters independently selected under each treatment.
 
-## Principal contribution
+| Evaluation sample | Full-duration folds | Mean universe component (percentage points) |
+|---|---:|---:|
+| Original seven | 7 | 15.17 |
+| Extended July | 22 | 12.02 |
+| Extended March | 23 | 13.21 |
 
-The article's main contribution is a controlled same-vendor experiment that compares genuine point-in-time ASX 200 membership with a retrospectively applied later constituent universe in the same seven-fold adaptive trend-following design.
+In the original seven folds, the total mean difference in benchmark-relative terminal NAV is 15.31 percentage points, comprising a universe component of 15.17 points and a signed parameter component of 0.14 points. Parameter effects vary across folds despite their small signed means.
 
-Retrospective universe construction raises mean benchmark-relative terminal NAV performance by **0.15305** (about **15.3 percentage points**) per evaluation fold. An exact symmetric two-factor decomposition attributes **0.15170** (about **15.17 points**) to the direct universe/composition channel and **0.00135** (about **0.14 points**) to endogenous parameter reselection, even though selected parameters change in five of seven folds. The universe component is positive in all seven matched folds. Cross-sectional concentration diagnostics indicate that the composition effect is broad rather than driven by a small number of extreme survivors.
+Compounded-NAV-consistent attribution reconciles security contributions with portfolio outcomes. Removing the ten largest positive contributors from both universe treatments leaves a mean universe component of 10.95 points in the original sample. The dominant mean universe effect persists under alternative roster, parameter-grid and cost specifications.
 
-The novelty claim is deliberately bounded. The experiment isolates the constituent-membership mechanism within common Norgate security coverage. It does **not** claim that survivorship bias is newly discovered, that historical-universe bias has never affected Australian momentum research, or that the controlled Norgate experiment fully explains the earlier Yahoo-based capstone result.
+Historical universe construction is therefore a distinct source of performance distortion that chronological parameter selection alone cannot correct. The findings concern the specified historical model; overlapping calendars and execution-data limitations constrain broader inference.
 
-## Supporting confirmatory study
+## Evidence and reproduction scope
 
-The broader publication design evaluates four pre-defined return-predictability mechanisms - trend following, mean reversion, pairs trading, and tax-loss selling - using historical point-in-time ASX 200 membership, walk-forward out-of-sample evaluation, ex-ante transaction-cost assumptions, dependence-aware inference, and Holm family-wise multiplicity control.
+The [versioned aggregate release](https://github.com/Marek-Czarnecki/return-predictability-australia/tree/v13-aggregate-1) contains fold-level results, calendar and inference summaries, NAV attribution summaries and robustness diagnostics in `data/v13/`, with SHA-256 hashes. The shared Python implementation reproduces all four manuscript tables and three figures from these retained aggregates. It does not independently rerun the original strategies or validate the licensed source observations.
 
-None of the four pre-defined mechanisms receives Holm-adjusted confirmatory support under the publication-standard design. This is important supporting context, but it is not the headline identity of the article.
+Licensed security-level market data, historical membership and security-level contribution records are not redistributed.
 
-## Reproducibility scope
+See [reproduction instructions](REPRODUCIBILITY_V13.md), [data availability](DATA_AVAILABILITY.md) and the [release inventory](PUBLIC_RELEASE_MANIFEST.md).
 
-This repository is deliberately narrower than the private analytical development workspace. It provides:
+## Earlier research evidence
 
-- redistributable aggregate evidence for the seven-fold A/B/C/D mechanism experiment;
-- aggregate concentration statistics supporting the cross-sectional claim;
-- frozen aggregate evidence for the four-test confirmatory family;
-- verification code for the manuscript's principal scientific invariants;
-- scripts that reproduce reviewer-facing tables and figures from public evidence; and
-- documentation of the boundary created by licensed Norgate Data.
+The original four-strategy confirmatory study and seven-fold diagnostic evidence remain in `data/evidence/`, with historical code in `scripts/` and `strategies/`. None of the four predefined mechanisms received Holm-adjusted confirmatory support. These materials provide historical context and are separate from the revised aggregate reproduction workflow.
 
-The underlying security-level market and historical constituent data are licensed from Norgate Data and are not redistributed here. Security-level contribution files used for the concentration diagnosis are not distributed.
+Earlier evidence provenance: private development commits `c835cd89e45a46b0b82356ef6b6d40334971da39` and `7b4bec52bcdf94691b2206c2049cfa6d69ba526e`. Revised aggregate implementation originates from private checkpoint `84641cd`; the public release tag identifies the executable snapshot and its evidence hashes.
 
-See `DATA_AVAILABILITY.md`, `REPRODUCIBILITY.md`, and `docs/PUBLICATION_EVIDENCE.md` for the precise evidence boundary and reproduction paths.
-
-## Evidence provenance
-
-Two frozen analytical states are relevant:
-
-- confirmatory publication evidence and the earlier diagnostic attribution package: private development commit `c835cd89e45a46b0b82356ef6b6d40334971da39`;
-- the post-rejection mechanism decomposition and concentration analysis supporting the revised manuscript contribution: private `publication-extension` commit `7b4bec52bcdf94691b2206c2049cfa6d69ba526e`.
-
-Public-only portability, documentation, and aggregate-reproduction files may be newer; they do not alter the frozen empirical results.
-
-## Status
-
-This repository is the publication-facing reproducibility package. The manuscript itself is maintained separately and is not distributed here.
