@@ -4,7 +4,7 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Marek-Czarnecki/return-predictability-australia/blob/v13-aggregate-1/reproduce_results.ipynb)
 
-Open the badge and select **Runtime → Run all**. The notebook retrieves the matching `v13-aggregate-1` release, installs dependencies, verifies aggregate evidence, and renders Tables 1–4 and Figures 1–3. The badge and bootstrap will work after the reviewed tag is published; actual Colab execution remains to be verified after publication. Platform sign-in or trust prompts may appear. No licensed data is needed or uploaded.
+Open the badge and select **Runtime → Run all**. The notebook retrieves the matching `v13-aggregate-1` release, installs dependencies, verifies aggregate evidence, and renders Tables 1–4 and Figures 1–3. The badge and bootstrap target the versioned release. Platform sign-in or trust prompts may appear. No licensed data is needed or uploaded.
 
 For a local terminal or Jupyter session, use Python 3.9 or later from the repository root:
 
@@ -17,7 +17,7 @@ python -m unittest discover -s tests -p 'test_reproduce_v13.py' -v
 jupyter notebook reproduce_results.ipynb
 ```
 
-On Windows activate with `.venv\Scripts\activate`. In Jupyter select Run all. The [notebook](reproduce_results.ipynb) uses the same analysis as the terminal script. Generated files go to `outputs/v13`; the frozen inputs are unchanged. This reproduces exhibits from retained aggregate results, not an independent rerun from licensed observations. See [v13 reproduction](REPRODUCIBILITY_V13.md) and [data availability](DATA_AVAILABILITY.md). The candidate aggregates require redistribution and disclosure clearance before publication.
+On Windows activate with `.venv\Scripts\activate`. In Jupyter select Run all. The [notebook](reproduce_results.ipynb) uses the same analysis as the terminal script. Generated files go to `outputs/v13`; the frozen inputs are unchanged. This reproduces exhibits from retained aggregate results, not an independent rerun from licensed observations. See [v13 reproduction](REPRODUCIBILITY_V13.md) and [data availability](DATA_AVAILABILITY.md). 
 
 ## Historical public companion
 
@@ -48,7 +48,7 @@ This repository is deliberately narrower than the private analytical development
 - scripts that reproduce reviewer-facing tables and figures from public evidence; and
 - documentation of the boundary created by licensed Norgate Data.
 
-The underlying security-level market and historical constituent data are licensed from Norgate Data and are not redistributed here. Security-level contribution files used for the concentration diagnosis are also withheld pending explicit redistribution/licensing clearance.
+The underlying security-level market and historical constituent data are licensed from Norgate Data and are not redistributed here. Security-level contribution files used for the concentration diagnosis are not distributed.
 
 See `DATA_AVAILABILITY.md`, `REPRODUCIBILITY.md`, and `docs/PUBLICATION_EVIDENCE.md` for the precise evidence boundary and reproduction paths.
 
