@@ -6,4 +6,4 @@ The original seven-fold sample and the extended July and March calendars are sep
 
 This package reproduces frozen aggregate results; it does not recompute the research from security-level observations. The licensed market data, historical membership and private intermediate records are not included. Full licensed-data recomputation is outside this package's scope. Earlier evidence and scripts remain available as documented in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 
-The Colab badge and bootstrap target the same planned immutable tag `v13-aggregate-1`. That tag must be created on the approved release commit after redistribution clearance; a fresh Colab Run all remains a release acceptance check. The local candidate is not yet a published release.
+The Colab badge and bootstrap target the same versioned release tag `v13-aggregate-1`.
