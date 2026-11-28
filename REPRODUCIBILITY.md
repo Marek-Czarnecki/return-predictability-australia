@@ -1,5 +1,7 @@
 # Reproducibility
 
+For manuscript v13 aggregate reproduction, use [REPRODUCIBILITY_V13.md](REPRODUCIBILITY_V13.md). The instructions below describe historical public evidence.
+
 This repository supports two reproducibility levels. The first is designed so that a reviewer can verify the article's principal aggregate claims without access to licensed source data. The second supports a full empirical rerun for researchers with lawful access to equivalent Norgate Data.
 
 ## 1. Evidence-level reproduction without licensed source data

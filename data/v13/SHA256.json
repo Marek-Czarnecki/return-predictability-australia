@@ -1,0 +1,10 @@
+{
+  "publication_fro_r1_nav_attribution_summary.json": "a590231b7cb13c3ebd8d5bbbadf76b4b6b60792f6678a6799728ed6f09686922",
+  "publication_fro_r1_robustness_cohort_summary.csv": "262128c561f672bb82e2ecb804ec18ec73a37272891fe658c2f3c0dc7ba00e05",
+  "publication_fro_r1_robustness_inclusion_summary.csv": "fd539235fe27c9beb792beb709e7fd8ae304b860bc4d8aa50d6d8c8cc4c2ba58",
+  "publication_fro_r1_robustness_removal.csv": "42269f9c8fd122cadbdb76c52ad79f70061e49ca68406ab04e431d1f8edc6ebf",
+  "publication_fro_r1_robustness_summary.csv": "3d1ba965e647a17389068e5cf131948a66c65fb45bc684db8a1fcd6e99b4ab76",
+  "publication_fro_r1_trend_2x2_calendar.csv": "f55e8ede6e6a9eb0f6da6c7c8449775255df0372855cf17524533489fd1572d4",
+  "publication_fro_r1_trend_2x2_decomposition.csv": "4b13d08bd62d9cfc76a0e6eb33b0328f95f6a71a192e059371402b1975837274",
+  "publication_fro_r1_trend_2x2_inference.csv": "91f32ed7fe907543519efe5cf49b719bda7f29e2bf6c1dafb4ab3c2fe0fe65f6"
+}

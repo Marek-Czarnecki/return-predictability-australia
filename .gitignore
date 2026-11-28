@@ -36,3 +36,6 @@ env/
 
 # Local editor workspace files
 *.code-workspace
+# Generated v13 aggregate exhibits
+/outputs/v13/
+.ipynb_checkpoints/

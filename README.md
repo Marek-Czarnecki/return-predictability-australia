@@ -1,5 +1,26 @@
 # Historical universe contamination in an adaptive trend-following backtest
 
+## Reproduce manuscript v13 from aggregate evidence
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Marek-Czarnecki/return-predictability-australia/blob/v13-aggregate-1/reproduce_results.ipynb)
+
+Open the badge and select **Runtime → Run all**. The notebook retrieves the matching `v13-aggregate-1` release, installs dependencies, verifies aggregate evidence, and renders Tables 1–4 and Figures 1–3. The badge and bootstrap will work after the reviewed tag is published; actual Colab execution remains to be verified after publication. Platform sign-in or trust prompts may appear. No licensed data is needed or uploaded.
+
+For a local terminal or Jupyter session, use Python 3.9 or later from the repository root:
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-v13.txt
+python scripts/reproduce_v13.py --evidence data/v13 --output outputs/v13
+python -m unittest discover -s tests -p 'test_reproduce_v13.py' -v
+jupyter notebook reproduce_results.ipynb
+```
+
+On Windows activate with `.venv\Scripts\activate`. In Jupyter select Run all. The [notebook](reproduce_results.ipynb) uses the same analysis as the terminal script. Generated files go to `outputs/v13`; the frozen inputs are unchanged. This reproduces exhibits from retained aggregate results, not an independent rerun from licensed observations. See [v13 reproduction](REPRODUCIBILITY_V13.md) and [data availability](DATA_AVAILABILITY.md). The candidate aggregates require redistribution and disclosure clearance before publication.
+
+## Historical public companion
+
 This repository is the public reproducibility companion for the empirical study **Historical universe contamination in an adaptive trend-following backtest: Evidence from Australian equities**.
 
 ## Principal contribution
