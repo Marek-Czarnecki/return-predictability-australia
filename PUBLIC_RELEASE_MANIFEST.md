@@ -1,8 +1,8 @@
-# Proposed public release file manifest
+# Public release file manifest
 
-Local candidate only; redistribution and disclosure clearance and release authorization are pending. Base public commit `0b919a7150e91969b22a51869c45c5d04ad4ccd0`. Aggregate implementation originates from private staging checkpoint `84641cd`; the evidence hashes are recorded in `data/v13/SHA256.json`. The planned tag `v13-aggregate-1` must identify the final approved commit and has not been published. Existing tracked files remain in the proposed release, preserving historical evidence and implementation. Four unused staged trading-audit summaries were excluded.
+Base public commit `0b919a7150e91969b22a51869c45c5d04ad4ccd0`. Aggregate implementation originates from private staging checkpoint `84641cd`; the evidence hashes are recorded in `data/v13/SHA256.json`. The release identifier is `v13-aggregate-1`. Existing tracked files remain in the release, preserving historical evidence and implementation. Four unused staged trading-audit summaries were excluded.
 
-The package excludes local environments, generated outputs, notebook execution outputs, licensed security-level observations, historical membership and private traces. This inventory is not a rights clearance. Review the final commit and its history before publication.
+The package excludes local environments, generated outputs, notebook execution outputs, licensed security-level observations, historical membership and private traces.
 
 ## Added files
 
