@@ -1,6 +1,6 @@
 # Data availability
 
-The candidate v13 aggregates in `data/v13/` contain fold-level results, calendar and inference summaries, NAV concentration, robustness, inclusion and cohort summaries. `data/v13/SHA256.json` records their hashes. These candidates require redistribution and disclosure clearance before public release. They are aggregate analytical results, not source observations; reproducing exhibits does not independently validate the licensed inputs. See [v13 reproduction](REPRODUCIBILITY_V13.md).
+The v13 aggregates in `data/v13/` contain fold-level results, calendar and inference summaries, NAV concentration, robustness, inclusion and cohort summaries. `data/v13/SHA256.json` records their hashes. They are aggregate analytical results, not source observations; reproducing exhibits does not independently validate the licensed inputs. See [v13 reproduction](REPRODUCIBILITY_V13.md).
 
 ## Earlier public evidence
 
